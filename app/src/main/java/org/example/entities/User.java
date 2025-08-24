@@ -50,6 +50,12 @@ public class User {
         this.ticketsBooked = ticketsBooked;
     }
 
+    public void printTickets() {
+        for (int i = 0; i < ticketsBooked.size(); i++) {
+            System.out.println(ticketsBooked.get(i).getTicketInfo());
+        }
+    }
+
     public String getUserId() {
         return userId;
     }
